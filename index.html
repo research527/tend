@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Tend</title>
+  <meta name="description" content="Every day you tend one small thing, and your brand blooms.">
+  <meta name="theme-color" content="#FAF5EF">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Tend">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,480..560,80&amp;family=Instrument+Sans:wght@400..600&amp;display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <header class="act act-header">
+      <p class="eyebrow" id="date-line">Today</p>
+      <h1 class="greeting"><span class="line"><span class="line-inner" id="greeting">Hello, Natalie.</span></span></h1>
+      <div class="garden" id="garden">
+        <svg viewBox="0 0 342 88" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+          <line x1="0" y1="80" x2="342" y2="80" class="garden-ground"></line>
+          <circle cx="14" cy="80" r="3" class="garden-seed"></circle>
+        </svg>
+      </div>
+      <p class="streak-line" id="streak-line">Tend one thing today to plant the first stem.</p>
+    </header>
+
+    <section class="act act-today" aria-labelledby="today-eyebrow">
+      <p class="eyebrow" id="today-eyebrow">Today</p>
+      <ol class="goal-list" id="today-list"></ol>
+      <noscript>
+        <p class="note">Tend needs JavaScript to bring in today&rsquo;s goals. They&rsquo;ll be waiting when it&rsquo;s back on.</p>
+      </noscript>
+    </section>
+
+    <section class="act act-tended">
+      <details id="tended-details">
+        <summary><span class="eyebrow">Tended</span><span class="eyebrow tended-count" id="tended-count"></span></summary>
+        <ol class="tended-list" id="tended-list"></ol>
+      </details>
+    </section>
+
+    <footer class="act act-footer">
+      <hr class="footer-rule">
+      <svg class="footer-stem" viewBox="0 0 24 34" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+        <path d="M12 32 Q 11 20 13 6" class="fs-stem"></path>
+        <path d="M12.4 18 Q 6.5 16.5 4.5 10.5 Q 10.8 11.5 12.4 18 Z" class="fs-leaf"></path>
+        <circle cx="13.2" cy="5.4" r="2.6" class="fs-bloom"></circle>
+      </svg>
+      <p class="footer-line">Tend one small thing.</p>
+    </footer>
+  </main>
+
+  <p class="toast" id="toast" role="status" aria-live="polite"></p>
+
+  <script src="app.js"></script>
+</body>
+</html>

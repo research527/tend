@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "updated": "2026-06-10",
+  "goals": [
+    {
+      "id": "origin-story-grill",
+      "order": 1,
+      "title": "Tell your origin story out loud",
+      "detail": "Hop into Claude and do a Grill Me session on your 'thick of it' season — what it looked and felt like, and what pulled you out.",
+      "promptSeed": "Grill me on my origin story. Help me find the real, tellable version of my 'thick of it' season and what pulled me out.",
+      "pillar": "Story",
+      "estMinutes": 30
+    },
+    {
+      "id": "origin-story-write",
+      "order": 2,
+      "title": "Write the 60-second version",
+      "detail": "Draft the short spoken version of your origin story you could say at the start of a class or podcast.",
+      "promptSeed": "Help me write the 60-second spoken version of my origin story based on our last session.",
+      "pillar": "Story",
+      "estMinutes": 20
+    },
+    {
+      "id": "brand-name-brainstorm",
+      "order": 3,
+      "title": "Brainstorm brand names",
+      "detail": "Generate and react to 20 name directions with Claude. Don't pick — just sort into warm / cold piles.",
+      "promptSeed": "Brainstorm 20 brand name directions for my wellness community for depleted moms. I'll sort them into warm and cold piles.",
+      "pillar": "Brand",
+      "estMinutes": 30
+    },
+    {
+      "id": "brand-name-shortlist",
+      "order": 4,
+      "title": "Pressure-test the top 3 names",
+      "detail": "Grill Me session on your shortlist: domain, trademark vibe, does it pass the 'say it at school pickup' test.",
+      "promptSeed": "Grill me on my top 3 brand name candidates.",
+      "pillar": "Brand",
+      "estMinutes": 20
+    },
+    {
+      "id": "community-platform",
+      "order": 5,
+      "title": "Choose where the community lives",
+      "detail": "Compare Circle vs. app vs. Facebook with Claude and make a real decision.",
+      "promptSeed": "Help me decide where my mom-wellness community should live. Compare the realistic options and push me to a decision.",
+      "pillar": "Community",
+      "estMinutes": 30
+    },
+    {
+      "id": "podcast-concept",
+      "order": 6,
+      "title": "Shape the podcast concept",
+      "detail": "Topic, format, who it's for, and how it feeds the community.",
+      "promptSeed": "Grill me on my podcast concept — topic, format, audience, and how it fits the brand.",
+      "pillar": "Podcast",
+      "estMinutes": 30
+    },
+    {
+      "id": "business-model",
+      "order": 7,
+      "title": "Decide how this makes money",
+      "detail": "Membership, courses, or both — map the model with Claude.",
+      "promptSeed": "Help me design the business model for my wellness community. Pressure-test membership vs. courses vs. hybrid.",
+      "pillar": "Business",
+      "estMinutes": 30
+    },
+    {
+      "id": "content-pillars",
+      "order": 8,
+      "title": "Define what you teach weekly",
+      "detail": "Turn movement / nutrition / spirit into a concrete weekly teaching rhythm.",
+      "promptSeed": "Help me turn my content pillars into a concrete weekly teaching rhythm for my community.",
+      "pillar": "Content",
+      "estMinutes": 25
+    },
+    {
+      "id": "build-first",
+      "order": 9,
+      "title": "Pick the first thing you build",
+      "detail": "Website, community, podcast, or course — choose the entry point and commit.",
+      "promptSeed": "Grill me on what I should build first — website, community, podcast, or course.",
+      "pillar": "Launch",
+      "estMinutes": 20
+    }
+  ]
+}
